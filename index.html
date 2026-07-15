@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio | วรากร พรมนิล</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Kanit',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#06152d;
+overflow-x:hidden;
+color:white;
+
+}
+
+/* Starry Night */
+
+body::before{
+
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+
+background:
+radial-gradient(circle at 15% 15%,#234b95 0,#10294f 20%,transparent 22%),
+radial-gradient(circle at 75% 12%,#355db5 0,#10294f 18%,transparent 20%),
+radial-gradient(circle at 65% 75%,#2d5bb7 0,#10294f 18%,transparent 20%),
+linear-gradient(135deg,#051324,#0c2858,#08162b);
+
+z-index:-3;
+
+}
+
+body::after{
+
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+
+background-image:
+
+radial-gradient(#ffd54f 2px,transparent 3px),
+radial-gradient(#ffe48d 1px,transparent 2px);
+
+background-size:120px 120px,70px 70px;
+
+opacity:.45;
+
+animation:stars 60s linear infinite;
+
+z-index:-2;
+
+}
+
+@keyframes stars{
+
+from{
+transform:translateY(0);
+}
+
+to{
+transform:translateY(-250px);
+}
+
+}
+
+nav{
+
+position:fixed;
+top:0;
+width:100%;
+padding:18px;
+
+display:flex;
+justify-content:center;
+
+background:rgba(0,0,0,.3);
+backdrop-filter:blur(12px);
+
+z-index:100;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+margin:0 25px;
+font-size:20px;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#ffd54f;
+
+}
+
+header{
+
+height:100vh;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+padding:30px;
+
+}
+
+.container{
+
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+justify-content:center;
+
+gap:60px;
+
+max-width:1200px;
+
+}
+
+.left{
+
+flex:1;
+min-width:320px;
+
+}
+
+.left h1{
+
+font-size:65px;
+color:#ffd54f;
+
+}
+
+.left h2{
+
+font-size:35px;
+margin:10px 0;
+
+}
+
+.left p{
+
+font-size:22px;
+line-height:2;
+
+}
+
+button{
+
+margin-top:30px;
+
+padding:15px 35px;
+
+border:none;
+border-radius:50px;
+
+background:#ffd54f;
+
+font-size:20px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+.frame{
+
+padding:15px;
+
+background:linear-gradient(45deg,#7a5300,#ffd54f,#7a5300);
+
+border-radius:20px;
+
+box-shadow:0 0 35px rgba(255,213,79,.5);
+
+animation:float 4s ease-in-out infinite;
+
+}
+
+.frame img{
+
+width:360px;
+
+border-radius:12px;
+
+display:block;
+
+filter:
+
+contrast(110%)
+
+saturate(120%)
+
+sepia(.12)
+
+brightness(105%);
+
+}
+
+@keyframes float{
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+section{
+
+padding:100px 10%;
+
+}
+
+.title{
+
+font-size:45px;
+text-align:center;
+color:#ffd54f;
+
+margin-bottom:50px;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(10px);
+
+padding:30px;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,.15);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 25px rgba(255,213,79,.3);
+
+}
+
+.card h3{
+
+font-size:28px;
+
+color:#ffd54f;
+
+margin-bottom:15px;
+
+}
+
+.card p{
+
+font-size:20px;
+
+}
+
+footer{
+
+padding:35px;
+
+text-align:center;
+
+background:#03101d;
+
+font-size:18px;
+
+color:#bbb;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<a href="#">หน้าแรก</a>
+<a href="#about">เกี่ยวกับ</a>
+<a href="#skill">ความสามารถ</a>
+<a href="#hobby">งานอดิเรก</a>
+
+</nav>
+
+<header>
+
+<div class="container">
+
+<div class="left">
+
+<h1>Portfolio</h1>
+
+<h2>นาย วรากร พรมนิล</h2>
+
+<p>
+🏫 ชั้น ม.5/1<br>
+🆔 เลขที่ 17
+</p>
+
+<button onclick="document.getElementById('about').scrollIntoView()">
+ดูเพิ่มเติม
+</button>
+
+</div>
+
+<div class="frame">
+
+<img src="me.jpg">
+
+</div>
+
+</div>
+
+</header>
+
+<section id="about">
+
+<h2 class="title">เกี่ยวกับฉัน</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>😊 แนะนำตัว</h3>
+
+<p>
+สวัสดีครับ ผมชื่อ
+<b>นาย วรากร พรมนิล</b>
+กำลังศึกษาอยู่ชั้นมัธยมศึกษาปีที่ 5/1
+และเป็นผู้ที่ชื่นชอบงานศิลปะและการเรียนรู้สิ่งใหม่ ๆ
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skill">
+
+<h2 class="title">ความสามารถพิเศษ</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🎨 วาดรูป</h3>
+
+<p>
+ชื่นชอบการวาดภาพ
+ทั้งภาพการ์ตูน ภาพวิว
+และการออกแบบต่าง ๆ
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="hobby">
+
+<h2 class="title">เวลาว่าง</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🎧 ฟังเพลง</h3>
+
+<p>
+ชอบฟังเพลงเพื่อผ่อนคลาย
+สร้างแรงบันดาลใจ
+และเพิ่มสมาธิในการทำงาน
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+⭐ Starry Night Portfolio ⭐<br>
+
+© 2026 Warakorn Promnil
+
+</footer>
+
+</body>
+</html>
